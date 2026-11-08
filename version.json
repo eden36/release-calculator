@@ -1,9 +1,9 @@
 {
-  "version": "1.2.5",
-  "android_url": "https://github.com/eden36/release-calculator/releases/download/v1.2.5/my-calculator-android-v1.2.5.apk",
-  "android_sha256": "f7711b7bea895328eae8c36238611f323e02e771b9045052cd48060f2190c125",
-  "windows_url": "https://github.com/eden36/release-calculator/releases/download/v1.2.5/my-calculator-windows-v1.2.5-setup.exe",
-  "windows_sha256": "6d9808e097dac7f414cadeae5c823bdf08e52ac0c11f8aacc259c4fe820ec8bb",
+  "version": "1.2.6",
+  "android_url": "https://github.com/eden36/release-calculator/releases/download/v1.2.6/my-calculator-android-v1.2.6.apk",
+  "android_sha256": "e4bb802436ba123939b28569dfa647aa48b218275a9a40e2e9366c670e00eace",
+  "windows_url": "https://github.com/eden36/release-calculator/releases/download/v1.2.6/my-calculator-windows-v1.2.6-setup.exe",
+  "windows_sha256": "b1c39aa76dd8a1d6b908f0f78336d73ba71be42ccdc4cff21f138834fb595a5b",
   "changelog": "",
-  "released_at": "2026-10-16"
+  "released_at": "2026-11-08"
 }
